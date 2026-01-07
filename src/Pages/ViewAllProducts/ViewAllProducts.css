@@ -1,0 +1,22 @@
+.view-all-prod-head{
+    font-weight: bold;
+    padding: 5px;
+}
+
+.view-all-prod-subhead{
+    font-size: small;
+    
+}
+
+.modal-img{
+    max-width: 200px;
+}
+.modal-footer-btn-checkout{
+    width: 500px;
+  
+}
+.button-center{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
